@@ -1,0 +1,10 @@
+langchain>=1.0
+langgraph>=0.2
+python-dotenv>=1.0
+streamlit>=1.38
+ 
+
+langchain-openai>=0.2        # for OpenAI models
+langchain-anthropic>=0.3     
+langchain-google-genai>=2.0 
+ 
